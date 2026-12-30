@@ -1,0 +1,18 @@
+{
+  "name": "BIGCASH",
+  "short_name": "BIGCASH",
+  "description": "Espace BIGCASH — démonstration",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08070d",
+  "theme_color": "#090610",
+  "icons": [
+    {
+      "src": "logo-bigcash.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
